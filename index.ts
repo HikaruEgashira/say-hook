@@ -61,7 +61,7 @@ function getApiKey(): string {
   if (result.exitCode === 0) {
     return result.stdout.toString().trim();
   }
-  console.error("Error: ElevenLabs API key not found in Keychain.\nRun: security add-generic-password -a \"$USER\" -s \"elevenlabs-api-key\" -W");
+  console.error("Error: ElevenLabs API key not found in Keychain.\nRun: security add-generic-password -a \"$USER\" -s \"elevenlabs-api-key\" -w");
   process.exit(1);
 }
 
