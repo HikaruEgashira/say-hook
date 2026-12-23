@@ -19,7 +19,7 @@ setup following instruction https://raw.githubusercontent.com/HikaruEgashira/say
 Store your ElevenLabs API key in the macOS Keychain:
 
 ```bash
-security add-generic-password -a "$USER" -s "elevenlabs-api-key" -W
+security add-generic-password -a "$USER" -s "elevenlabs-api-key" -w
 ```
 
 Optional environment variables:
